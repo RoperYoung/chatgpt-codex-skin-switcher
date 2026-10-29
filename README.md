@@ -2,7 +2,7 @@
   <img src="assets/brand-logo.png" width="92" alt="ChatGPT/Codex Skin Switcher 标志">
 </p>
 
-<h1 align="center">ChatGPT/Codex Skin Switcher</h1>
+<h1 align="center">ChatGPT Skin Switcher</h1>
 
 <p align="center">
   <strong>让 ChatGPT 与 Codex，拥有你的工作氛围。</strong>
